@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Sarthaks-Git
-- 👀 I’m interested in Web Development and Python 
+- 👀 I’m interested in Web Development and Artificial Intelligence and Machine Learning
 - 🌱 I’m currently learning Web Development and Python
-- 💞️ I’m looking to collaborate on my future Projects which would be based on the Machine Learning and Web Development
+- 💞️ I’m looking to collaborate on my future Projects, which would be based on Machine Learning and Web Development
 - 📫 How to reach me ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
