@@ -61,9 +61,9 @@ A geospatial decision-support system that finds barren land and recommends green
 
 ### Tech stack
 
-**Backend:** Node.js · Express · MongoDB / Mongoose · Redis · REST APIs · JWT auth
-**Frontend:** React · Vite · Tailwind CSS · JavaScript
-**Languages:** JavaScript · Python
+**Backend:** Node.js · Express · MongoDB / Mongoose · Redis · REST APIs · JWT auth<br>
+**Frontend:** React · Vite · Tailwind CSS · JavaScript<br>
+**Languages:** JavaScript · Python<br>
 **Tools:** Git · GitHub · Docker · Vitest / Supertest · Vercel · Render
 
 <p>
